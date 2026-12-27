@@ -30,7 +30,7 @@
 
 name = "ys305ys-note-service"
 main = "_worker.js"
-compatibility_date = "2024-11-06"
+compatibility_date = "2025-08-10"
 workers_dev = true
 keep_vars = true
 
