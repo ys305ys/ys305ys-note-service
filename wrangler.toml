@@ -52,3 +52,7 @@ compatibility_flags = []
 binding = "KV"
 id = "19fcc4b1c9ac4c0ba360912d155a75d6"    # warp-yaml-KV（作者账号的命名空间，一键部署时会被自动改写）
 # Redeploy trigger 2026-12-27 (no functional change)
+# Workers Observability (diagnostics)
+[observability.logs]
+enabled= true
+invocation_logs= true
